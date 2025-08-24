@@ -1,0 +1,212 @@
+{
+   "featured":[
+      {
+         "date":1234,
+         "images_url":[
+            "https://kalshi.com",
+            "https://kalshi.com"
+         ],
+         "title":"The market for U.S. initial public offerings is starting to crack open",
+         "description":"The divergence looks like a simple economic bet that consumers are doing better than expected, as inflation...",
+         "event_ticker":"TICKER",
+         "card_title":"Companies Officially Announce an IPO in 2025",
+         "chart_url":"https://www.kalshi.com",
+         "yes_bid":81,
+         "yes_ask":19
+      }
+   ],
+   "today":[
+      {
+         "header_title":"Breaking",
+         "title":"Will Mr Beast raise $40M for clean water by Sep?",
+         "event_ticker":"TICKER",
+         "image_url":"https://kalshi.com"
+      },
+      {
+         "header_title":"Breaking",
+         "title":"Will Elon Musk sue Apple?",
+         "event_ticker":"TICKER",
+         "image_url":"https://kalshi.com"
+      },
+      {
+         "header_title":"Recurring",
+         "title":"Top Us artist on Spotfy tomorrow",
+         "event_ticker":"TICKER",
+         "image_url":"https://kalshi.com"
+      }
+   ],
+   "sections":[
+      {
+         "tags":[
+            "Trump",
+            "Rotten Tomatoes",
+            "Culture"
+         ],
+         "cards":[
+            {
+               "title":"New York City Mayor Election",
+               "event_ticker":"TICKER",
+               "markets":[
+                  {
+                     "image_url":"https://kalshi.com",
+                     "title":"Zohran Mandani",
+                     "market_ticker":"TICKER",
+                     "yes_bid":81,
+                     "yes_ask":19
+                  },
+                  {
+                     "image_url":"https://kalshi.com",
+                     "title":"Adam C...",
+                     "market_ticker":"TICKER",
+                     "yes_bid":4,
+                     "yes_ask":96
+                  }
+               ],
+               "volume":372.044
+            },
+            {
+               "title":"Fed decision in September?",
+               "event_ticker":"TICKER",
+               "markets":[
+                  {
+                     "image_url":"https://kalshi.com",
+                     "title":"Cut 25bps",
+                     "market_ticker":"TICKER",
+                     "yes_bid":81,
+                     "yes_ask":19
+                  },
+                  {
+                     "image_url":"https://kalshi.com",
+                     "title":"Cut 50bps",
+                     "market_ticker":"TICKER",
+                     "yes_bid":4,
+                     "yes_ask":96
+                  }
+               ],
+               "volume":372.044
+            },
+            {
+               "title":"New York J at Baltimore",
+               "event_ticker":"TICKER",
+               "markets":[
+                  {
+                     "image_url":"https://kalshi.com",
+                     "title":"NYJ",
+                     "market_ticker":"TICKER",
+                     "yes_bid":81,
+                     "yes_ask":19
+                  },
+                  {
+                     "image_url":"https://kalshi.com",
+                     "title":"BAL",
+                     "market_ticker":"TICKER",
+                     "yes_bid":4,
+                     "yes_ask":96
+                  }
+               ],
+               "volume":372.044
+            }
+         ]
+      },
+      {
+         "tags":[
+            "Pro Football"
+         ],
+         "cards":[
+            {
+               "title":"Pro Football Champion?",
+               "event_ticker":"TICKER",
+               "markets":[
+                  {
+                     "image_url":"https://kalshi.com",
+                     "title":"PHI",
+                     "market_ticker":"TICKER",
+                     "yes_bid":12,
+                     "yes_ask":88
+                  },
+                  {
+                     "image_url":"https://kalshi.com",
+                     "title":"NYC",
+                     "market_ticker":"TICKER",
+                     "yes_bid":4,
+                     "yes_ask":96
+                  }
+               ],
+               "volume":372.044
+            }
+         ]
+      }
+   ],
+   "sub_sections":[
+      {
+         "tags":[
+            "Rotten Tomatoes",
+            "Culture"
+         ],
+         "cards":[
+            {
+               "image_url":"https://kalshi.com",
+               "title":"Americana Rotten Tomatoes score?",
+               "event_ticker":"TICKER",
+               "market_ticker":"TICKER",
+               "market_yes_subtitle":"Above 42",
+               "yes_bid":72,
+               "yes_ask":28
+            },
+            {
+               "image_url":"https://kalshi.com",
+               "title":"Allien: Earth Rotten Tomatoes score?",
+               "event_ticker":"TICKER",
+               "market_ticker":"TICKER",
+               "market_yes_subtitle":"Above 95",
+               "yes_bid":35,
+               "yes_ask":65
+            },
+            {
+               "image_url":"https://kalshi.com",
+               "title":"Who will vote for releasing the Epstein files in the House",
+               "event_ticker":"TICKER",
+               "market_ticker":"TICKER",
+               "market_yes_subtitle":"Nancy Pelosi",
+               "yes_bid":28,
+               "yes_ask":72
+            }
+         ]
+      },
+      {
+         "tags":[
+            "NFL",
+            "Maden Pro"
+         ],
+         "cards":[
+            {
+               "image_url":"https://kalshi.com",
+               "title":"Who will headline the Pro Football Championship",
+               "event_ticker":"TICKER",
+               "market_ticker":"TICKER",
+               "market_yes_subtitle":"Post Malone",
+               "yes_bid":72,
+               "yes_ask":28
+            },
+            {
+               "image_url":"https://kalshi.com",
+               "title":"Madden Pro Football 26",
+               "event_ticker":"TICKER",
+               "market_ticker":"TICKER",
+               "market_yes_subtitle":"75 or higher",
+               "yes_bid":12,
+               "yes_ask":88
+            },
+            {
+               "image_url":"https://kalshi.com",
+               "title":"Comeback player of the year",
+               "event_ticker":"TICKER",
+               "market_ticker":"TICKER",
+               "market_yes_subtitle":"Alden Hutchinson",
+               "yes_bid":28,
+               "yes_ask":72
+            }
+         ]
+      }
+   ]
+}
